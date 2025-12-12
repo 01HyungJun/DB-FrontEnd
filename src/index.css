@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* PC 기준 기본값 설정 */
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* 전체 배경색 + 폰트만 살짝 지정 */
+body {
+  background-color: #f1f5f9; /* tailwind bg-slate-100 수준 */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* 링크 기본 스타일 (원하면 나중에 Tailwind로 대체 가능) */
+a {
+  text-decoration: none;
+}
+
+.ProseMirror {
+  outline: none;
+  min-height: 200px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* 상세 보기용은 박스 테두리 없이 자연스럽게 */
+.ProseMirror p {
+  margin: 0 0 0.5rem;
+}
